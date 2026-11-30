@@ -71,6 +71,6 @@ Graduation: December 11, 2026
 
 ## Contact
 
-- [LinkedIn](LinkedIn URL)
+- [LinkedIn](https://www.linkedin.com/in/cayson-morey-4b9080453/)
 - Email: cayson01@aol.com
 - [Portfolio Website](Portfolio Website URL)

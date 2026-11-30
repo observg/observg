@@ -27,7 +27,7 @@ Application Development: Microsoft Power Apps
 
 ## Featured Projects
 
-### [Slot Machine](link to slot machine repository when I make it)
+### [Slot Machine](https://github.com/observg/slot-machine/tree/main)
 
 **Technologies:** Unity, C#
 
